@@ -17,7 +17,7 @@ My first results looked strong (R² = 0.85 for size). When I re-evaluated the wo
 | **Targets** | Average size (nm), as `log10(size)`. Shape, as spherical vs non-spherical. |
 | **Methods** | Chemistry-informed features, paper-grouped nested cross-validation, baselines, paired bootstrap over papers, permutation importance, within-paper effect analysis |
 | **Stack** | Python, pandas, scikit-learn, scipy, seaborn/matplotlib |
-| **My role** | Literature search, data extraction and curation, cleaning, modelling, and the critical re-evaluation |
+| **My role** | Literature search, data extraction and curation, cleaning, modelling, and the re-evaluation |
 | **Supervisor** | Dr. Ashutosh Singh, Professor, College of Engineering, University of Guelph |
 | **Certificate** | [Mitacs Globalink completion certificate](docs/Mitacs_Globalink_Completion_Certificate.pdf) |
 
@@ -199,7 +199,7 @@ The project showed me how easily a dataset assembled from many human sources hid
 
 1. **Language-model-assisted data extraction.** The bottleneck was reading papers by hand. Extraction with language models and human verification, with measured agreement between extractors, could scale the dataset, and turns data-quality questions (disagreement between extractors, ambiguous reporting) into an NLP problem.
 2. **A benchmark with held-out sources.** A public dataset and leaderboard where models are scored on unseen papers, with a datasheet that documents provenance, units and known gaps.
-3. **Modelling source-level disagreement.** The methodological lesson, that variation between sources is structure to model and not noise to discard, applies directly to data labelled by many annotators. It motivates evaluating NLP models on held-out annotators and treating annotator disagreement as a representation problem, which is the direction of my doctoral application.
+3. **Modelling source-level disagreement.** The methodological lesson, that variation between sources is structure to model and not noise to discard, applies directly to data labelled by many annotators. It motivates evaluating NLP models on held-out annotators and treating annotator disagreement as a representation problem.
 
 ---
 
@@ -215,7 +215,7 @@ The project showed me how easily a dataset assembled from many human sources hid
 ├── notebooks/
 │   ├── Chemical_Synthesis_v2.ipynb     # re-evaluation 
 │   ├── Green_Synthesis_v2.ipynb        # re-evaluation 
-│   └── archive_initial/                # initial notebooks (random split), kept for comparison
+│   └── archive_initial/                # initial notebooks (random split)
 ├── src/
 │   └── np_utils.py                     # parsing, grouped CV, bootstrap, permutation importance
 ├── scripts/
